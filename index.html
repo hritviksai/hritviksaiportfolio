@@ -349,15 +349,20 @@
           </div>
           <h3 class="text-xl font-bold text-white mb-3">BhashaSetu</h3>
           <p class="text-slate-400 text-sm leading-relaxed mb-5">
-            A context-aware English-to-Hindi machine translation tool built with fine-tuned Transformer models
-            and a Flask backend. Achieves high BLEU scores with domain-specific glossary injection.
+            A domain-specific neural machine translation system using 4 MarianMT Transformer models (FP16)
+            fine-tuned on 200k Samanantar sentence pairs per direction for bidirectional English–Hindi and
+            English–Marathi government/legal translation, benchmarked with sacrebleu. Features a 6-stage hybrid
+            Flask pipeline with a CSTT glossary and domain-preserving autocorrect, PDF/TXT translation, voice I/O,
+            Hinglish transliteration, and Docker deployment on Render with on-demand single-model caching.
           </p>
           <div class="flex flex-wrap gap-2">
             <span class="tech-tag violet">Python</span>
-            <span class="tech-tag violet">Transformers</span>
+            <span class="tech-tag violet">PyTorch</span>
+            <span class="tech-tag violet">Hugging Face Transformers</span>
+            <span class="tech-tag violet">SentencePiece</span>
             <span class="tech-tag violet">Flask</span>
-            <span class="tech-tag violet">Hugging Face</span>
-            <span class="tech-tag violet">NLP</span>
+            <span class="tech-tag violet">Docker</span>
+            <span class="tech-tag violet">sacrebleu</span>
           </div>
         </div>
 
@@ -390,9 +395,10 @@
           </div>
           <h3 class="text-xl font-bold text-white mb-3">Explolysis</h3>
           <p class="text-slate-400 text-sm leading-relaxed mb-5">
-            A web application that allows users to upload datasets and automatically perform exploratory
-            data analysis — enabling dynamic visualizations and insights generation without requiring
-            manual coding.
+            A full-stack automated EDA platform where users upload CSV, Excel, or JSON datasets and instantly get
+            summary statistics, interactive Plotly charts, and outlier and correlation analysis. Integrates Gemini
+            2.0 Flash to stream live AI insights in real time via Server-Sent Events (SSE), alongside an editable
+            data table with an aggregate formula calculator—replacing manual notebook coding with a zero-code dashboard.
           </p>
           <div class="flex flex-wrap gap-2">
             <span class="tech-tag emerald">Python</span>
@@ -427,9 +433,11 @@
           </div>
           <h3 class="text-xl font-bold text-white mb-3">netdocs-rag</h3>
           <p class="text-slate-400 text-sm leading-relaxed mb-5">
-            A self-hosted Conversational Hybrid RAG microservice built from primitives without LangChain, combining
-            384-dim dense embeddings and BM25 sparse vectors in Qdrant via Reciprocal Rank Fusion (k=60) with
-            follow-up query rewriting, SSE streaming, PDF/TXT/MD uploads, and a 21-query benchmark achieving 100% Hit@3.
+            A local, privacy-first AI document &amp; chat assistant built from scratch (without LangChain) where
+            users upload PDF, TXT, or Markdown files and get grounded answers with source citations. Features a
+            chat interface with follow-up memory that automatically rewrites questions and streams replies live,
+            Dense, BM25, and Hybrid search in Qdrant achieving 100% top-3 retrieval accuracy across a 21-question
+            test set, and automated Pytest unit tests.
           </p>
           <div class="flex flex-wrap gap-2">
             <span class="tech-tag cyan">Python</span>
